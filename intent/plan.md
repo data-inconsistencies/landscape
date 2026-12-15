@@ -15,6 +15,7 @@
 | 11 | Versioned data files, so deploys do not leave items spinning | `scripts/version_data.py` | `make test`, caching browser check |
 | 12 | Google Analytics with consent | `analytics/`, `scripts/add_analytics.py` | `make test`, browser check |
 | 13 | CLAUDE.md and REVIEW.md | | none |
+| 14 | Canonical link with the trailing slash | `scripts/canonical_slash.py` | `make test`, `make build-public` |
 
 Riskiest step: 7, because it replaces everything on `gh-pages`.
 Left out: Crunchbase data, archived projects, a scheduled link check.
