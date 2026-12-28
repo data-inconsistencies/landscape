@@ -102,6 +102,7 @@ available, so the PNG or JPEG is wrapped in an SVG file. Replace it when the own
 | grafana.svg | https://raw.githubusercontent.com/cncf/landscape/HEAD/hosted_logos/grafana.svg |  |
 | great-expectations.svg | https://raw.githubusercontent.com/lfai/landscape/HEAD/hosted_logos/great-expectations.svg |  |
 | ibis.svg | https://raw.githubusercontent.com/ibis-project/ibis/HEAD/docs/logo.svg |  |
+| iceblood.svg | https://raw.githubusercontent.com/nicosuave/iceblood/HEAD/assets/icon.svg |  |
 | ingestr.svg | https://raw.githubusercontent.com/bruin-data/ingestr/HEAD/resources/ingestr.svg |  |
 | juicefs.svg | https://raw.githubusercontent.com/cncf/landscape/HEAD/hosted_logos/juicefs.svg |  |
 | jupyter.svg | https://raw.githubusercontent.com/cncf/landscape/HEAD/hosted_logos/jupyter_logo.svg |  |
@@ -145,6 +146,7 @@ available, so the PNG or JPEG is wrapped in an SVG file. Replace it when the own
 | project-nessie.svg | https://raw.githubusercontent.com/projectnessie/nessie/HEAD/site/docs/img/nessie.svg |  |
 | qlik.svg | https://cdn.simpleicons.org/qlik |  |
 | quix-streams.svg | https://github.com/quixio.png?size=256 | raster |
+| quixote.svg | https://raw.githubusercontent.com/kenn-io/quixote/HEAD/docs/user/assets/logo.svg |  |
 | ray.svg | https://raw.githubusercontent.com/lfai/landscape/HEAD/hosted_logos/ray.svg |  |
 | recce.svg | https://github.com/DataRecce.png?size=256 | raster |
 | redash.svg | https://raw.githubusercontent.com/lfai/landscape/HEAD/hosted_logos/redash.svg | `<script>` removed |

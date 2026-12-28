@@ -171,6 +171,11 @@ categories:
             description: "Serverless data warehouse from Google Cloud that can also query open table formats."
             homepage_url: https://cloud.google.com/bigquery
             logo: google-bigquery.svg
+          - name: "Iceblood"
+            description: "SQL query engine for Apache Iceberg tables in object storage, with DuckDB's SQL dialect."
+            homepage_url: https://iceblood.org/
+            logo: iceblood.svg
+            repo_url: https://github.com/nicosuave/iceblood
           - name: "Microsoft Fabric"
             description: "Microsoft analytics platform that combines lakehouse, warehouse, data engineering and BI on OneLake."
             homepage_url: https://www.microsoft.com/en-us/microsoft-fabric
@@ -337,6 +342,13 @@ categories:
             homepage_url: https://py.iceberg.apache.org/
             logo: apache-iceberg.svg
             repo_url: https://github.com/apache/iceberg-python
+          - name: "Quixote"
+            description: "Query engine in C++20 for Arrow data and Parquet files, with SQL, Python, ADBC and C++ APIs."
+            homepage_url: https://quixote.sh/
+            logo: quixote.svg
+            repo_url: https://github.com/kenn-io/quixote
+            second_path:
+              - "Compute (SQL) / Query"
       - name: "Execution Acceleration"
         items:
           - name: "Apache DataFusion Comet"
